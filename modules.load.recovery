@@ -82,8 +82,6 @@ llcc-qcom.ko
 llcc_perfmon.ko
 lt9611uxc.ko
 lvstest.ko
-lzo-rle.ko
-lzo.ko
 mac80211.ko
 mdt_loader.ko
 mem-hooks.ko
